@@ -51,6 +51,9 @@ if 'course_outline' not in st.session_state:
 if 'context_from_rag' not in st.session_state:
     st.session_state.context_from_rag = ""
     
+if "antora_hbs_file" not in st.session_state:
+    st.session_state.antora_hbs_file = "antora.hbs"
+
 
 def update_ai_generated_topics():
     """
